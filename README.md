@@ -30,6 +30,7 @@ Interested in Backend Development & Spring Boot
 ## 📜 Certifications
 - SQLD (SQL Developer)
 - 정보처리기사
+- ADsP
 
 ## 📈 GitHub Stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seoyoon127&theme=nord_dark)
