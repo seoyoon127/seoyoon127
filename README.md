@@ -7,6 +7,8 @@
 Software Convergence Student<br>
 Interested in Backend Development & Spring Boot
 
+ <a href="mailto:leeseoyoon01@gmail.com">Email</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/seoyoon-lee-dev/">LinkedIn</a> &nbsp;&nbsp;
 </div>
 
 
